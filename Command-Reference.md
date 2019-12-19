@@ -7,7 +7,7 @@ Welcome to the CoCNonKP Document!
   * [Update for charasheet page](#update-for-charasheet-page)
   * [Update with params](#update-with-params)
 	* [arguments](#arguments)
-* [dice rolls](#dice-rolls)
+* [DICE Rolls](#dice-rolls)
   * [Dice roll](#dice-roll)
   * [Multi Dice Roll](#multi-dice-roll)
 	* [exampla](#exampla)
@@ -17,7 +17,7 @@ Welcome to the CoCNonKP Document!
   * [Param roll](#param-roll)
 	* [arguments](#arguments-2)
 	* [example](#example-2)
-  * [KP COMMAND](#kp-command)
+  * [KP Command](#kp-command)
 	* [KP Start](#kp-start)
 	* [Join](#join)
 	* [KP Order](#kp-order)
@@ -81,7 +81,7 @@ ANY_PARAM     Update target parameter.
 NUMBER        Fluctuating value  
 ```
 
-## dice rolls
+## Dice Rolls
 ### Dice roll
 
 ```
@@ -158,7 +158,7 @@ NUMBER         Fluctuating value
 /cc CON*3
 ```
 
-## KP COMMAND
+## KP Command
 
 ### KP Start
 
