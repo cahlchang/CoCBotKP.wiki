@@ -9,7 +9,7 @@ Welcome to the CoCNonKP Document!
 	* [arguments](#arguments)
 * [Dice Rolls](#dice-rolls)
   * [Dice roll](#dice-roll)
-  * [Multi Dice Roll](#multi-dice-roll)
+  * [Multi Dice roll](#multi-dice-roll)
 	* [exampla](#exampla)
   * [Skill roll](#skill-roll)
 	* [arguments](#arguments-1)
@@ -91,7 +91,7 @@ NUMBER        Fluctuating value
 # 1~100
 ```
 
-### Multi Dice Roll
+### Multi Dice roll
 
 ```
 /cc ${Dice_Count}d|D${Dice_Hedron_Number}( +|-....)
