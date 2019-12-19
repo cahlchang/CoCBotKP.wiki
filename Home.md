@@ -8,7 +8,8 @@ Welcome to the CoCNonKP wiki!
 
 /cc init http://${YOUR_CHARASHEET_PAGE}
 ```
-Your character sheet will be set.
+Your character sheet will be set.  
+And Your slack's display_name will changed.
 
 ### Show status
 
@@ -108,19 +109,62 @@ NUMBER         Fluctuating value
 ```
 /cc kp start
 
+# response
+Start a session.
+Join command
+/cc join ${YOUR_ID}
 ```
+The session starts and the command for join command returns.
 
 ### Join
+
+```
+/cc join ${KP_ID}
+```
+You can join using KP's user_id.
+
 ### KP Order
-### KP 
+```
+/cc kp order ${TARGET}
+# response
+TARGET ORDER
+1, ${USER_NAME_1} (12) 
+2, ${USER_NAME_2} (8) 
+3, ${USER_NAME_3} (7)
+```
+
+Sort participants by any value.
+
+#### example
+```
+/cc kp order dex
+```
+
 ### Hide roll dice
+```
+/cc hide ${SKILL}(${OPERANT}${VALUE}
+
+```
+
+Take secret action.
+The result is sent to the KP.
 
 ## Junk
-### 景気づけ
-### 素振り
-### 起床ガチャ
-### お祈り
+There are some prank commands
+```
+/cc pray
+```
 
 ## Debug
 ### Get
+```
+/cc get
+```
+You can get your parameters.
+
 ### Get State
+```
+/cc getstate
+```
+You can get your state parameters.
+
