@@ -122,6 +122,18 @@ ANY_SKILL     Rolld target skill.
 NUMBER        Fluctuating value  
 ```
 
+#### example
+```
+#en
+/cc library*2
+/cc kick+20
+/cc Listen
+#ja
+/cc 図書館*2
+/cc キック+20
+/cc 聞き耳
+```
+
 ### Param roll
 
 ```
