@@ -7,7 +7,7 @@ Welcome to the CoCNonKP Document!
   * [Update for charasheet page](#update-for-charasheet-page)
   * [Update with params](#update-with-params)
 	* [arguments](#arguments)
-* [DICE Rolls](#dice-rolls)
+* [Dice Rolls](#dice-rolls)
   * [Dice roll](#dice-roll)
   * [Multi Dice Roll](#multi-dice-roll)
 	* [exampla](#exampla)
