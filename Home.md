@@ -61,11 +61,55 @@ NUMBER        Fluctuating value
 # 1~100
 ```
 
+### Skill roll
 
+```
+/cc ${ANY_SKILL)(+|-|*|/)${NUMBER}
+
+# response
+@${YOUR_DISPLAY_NAME}
+${success/fail} 【${skill}】 ${rolld_value}/${achieved_value} (${your_skill_value}${operant}${rev_value})
+
+```
+#### arguments
+```
+ANY_SKILL     Rolld target skill.  
++|-|*|/           Operant  
+NUMBER        Fluctuating value  
+```
+
+### Param roll
+
+```
+/cc ${ANY_PARAM)(+|-|*|/)${NUMBER}
+
+# response
+@${YOUR_DISPLAY_NAME}
+${success/fail} 【${parameter}】 ${rolld_value}/${achieved_value} (${your_param_value}${operant}${rev_value})
+
+```
+#### arguments
+```
+ANY_PARAM      Rolld target skill.  
++|-|*|/        Operant  
+NUMBER         Fluctuating value  
+```
+
+#### example
+```
+/cc DEX*5
+/cc CON*3
+```
 
 ## KP COMMAND
 
 ### KP Start
+
+```
+/cc kp start
+
+```
+
 ### Join
 ### KP Order
 ### KP 
