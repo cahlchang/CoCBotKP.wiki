@@ -62,6 +62,21 @@ NUMBER        Fluctuating value
 # 1~100
 ```
 
+### Multi Dice Roll
+
+```
+/cc ${Dice_Count}d|D${Dice_Hedron_Number}( +|-....)
+
+# result
+${RESULT} 【ROLLED】
+${Dice_Count}d|D${Dice_Hedron_Number}                 ${EACH_RESULT} [plus|minus] 
+```
+
+#### exampla
+```
+/cc 1d10+1d6-1d6
+```
+
 ### Skill roll
 
 ```
